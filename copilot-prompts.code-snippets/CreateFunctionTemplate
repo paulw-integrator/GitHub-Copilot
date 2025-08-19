@@ -1,0 +1,28 @@
+{
+  "Create Function": {
+    "prefix": "copilot-func",
+    "body": ["// create function to ${1:describe task}"],
+    "description": "Prompt Copilot to generate a function"
+  },
+  "Generate Class": {
+    "prefix": "copilot-class",
+    "body": ["// generate class for ${1:describe class}"],
+    "description": "Prompt Copilot to generate a class"
+  },
+  "Call API": {
+    "prefix": "copilot-api",
+    "body": ["// call external API to ${1:describe action}"],
+    "description": "Prompt Copilot to generate API call logic"
+  },
+  "Write Unit Test": {
+    "prefix": "copilot-test",
+    "body": ["// write unit test for ${1:functionName}"],
+    "description": "Prompt Copilot to write a unit test"
+  },
+  "Optimize Performance": {
+    "prefix": "copilot-optimize",
+    "body": ["// optimize performance of ${1:code block}"],
+    "description": "Prompt Copilot to suggest performance improvements"
+  }
+}
+
